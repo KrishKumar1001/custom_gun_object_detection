@@ -1,0 +1,4 @@
+2025-10-01 00:40:59,307 - INFO - Created raw directory at artifacts/raw
+2025-10-01 00:40:59,308 - INFO - Downloading dataset: issaisasank/guns-object-detection
+2025-10-01 00:40:59,308 - ERROR - Error downloading dataset: module 'kagglehub' has no attribute 'download_dataset'
+2025-10-01 00:40:59,308 - ERROR - Data ingestion failed: Failed to download dataset: module 'kagglehub' has no attribute 'download_dataset' | Error: None | File: C:\Documents\End to End Data Science Project\Byself\Guns_Object_Detection\src\data_ingestion.py | Line: 57

@@ -1,0 +1,7 @@
+2025-10-05 11:14:51,928 - INFO - Data Preprocessing Initialized
+2025-10-05 11:14:51,929 - INFO - Loading data at index 0
+2025-10-05 11:14:51,929 - INFO - Image path: artifacts/raw\Images\1.jpeg
+2025-10-05 15:43:39,264 - INFO - Initializing Model Training
+2025-10-05 15:43:39,264 - INFO - Creating Faster R-CNN model with ResNet-50 backbone
+2025-10-05 15:43:56,757 - INFO - Model Architecture Initialized
+2025-10-05 15:43:56,757 - ERROR - Error during model initialization: 'FasterRCNNModel' object has no attribute 'to'
